@@ -33,10 +33,10 @@
         </div>
 
         <div x-show="sidebarOpen"
-             @click="sidebarOpen = false"
-             x-transition.opacity
-             class="fixed inset-0 bg-slate-900 bg-opacity-50 z-20 lg:hidden"
-             style="display: none;">
+        @click="sidebarOpen = false"
+        x-transition.opacity
+        class="fixed inset-0 bg-slate-900 bg-opacity-50 z-20 lg:hidden"
+        style="display: none;">
         </div>
 
     </div>
